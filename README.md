@@ -1,6 +1,6 @@
 
 <br/><div align="center">
-  <img src="https://github.com/itsmeandrel/itsmeandrel/blob/main/68c21ed82100af6606a5cc0927ab9438.jpg">
+  <img src="https://github.com/itsmeandrel/itsmeandrel/blob/main/Untitled2143_20261211012445.png">
 </div>
 <br/><div align="center">
   
